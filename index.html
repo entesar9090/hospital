@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+    <button id="close">close</button>
+    <button id="open">menu</button>
+    
+    <button id="btnScroll">❤️</button>
+
+    <div  class="contain">
+        <p>
+            <a href="#home">home</a>
+        </p>
+
+        <p>
+            <a href="#find-doctor">find a doctor</a>
+        </p>
+        <p>
+            <a href="#news">
+                news
+            </a>
+        </p>
+        <p>
+            <a href="#location">
+                location
+            </a>
+            </p>
+        
+        <p>questions</p>
+        
+        <p>blogs</p>
+        <p>chats</p>
+    </div>
+    </main>
+    <section>
+        <div id="home" >
+            
+            <div class="text">
+            <h1 style="text-transform: capitalize;">welcome to our hospital</h1>
+            
+            <p>we are here to serve you</p>
+            </div>
+        </div>
+    
+</section>
+<section>
+    <div id="find-doctor">
+
+        <img src="img/Designer.png" alt="" class="imgFind">
+        <div class="text">
+
+            <h1>Find a Doctor</h1>
+            <p>Search for doctors by specialty, location, or name.</p>
+            <input type="search" name="" id="search" >
+        </div>
+    </div>
+
+</section>
+<section  class="colorfull">
+    <hr>
+    <div  id="news">
+        
+        <div class="photo">
+            <img onclick="mainImg.src=this.src" src="https://i.pinimg.com/736x/35/d7/13/35d713efeef49970f8bb8042b5ccd1de.jpg" alt="" class="img2">
+            <img onclick="mainImg.src=this.src" src="https://modular.hutchies.com.au/generated/480w-3-2/hb-h-loganhospitalsubacuteward-11-lowres-jpg.jpg?1664348601" alt="" class="img2">
+            <img onclick="mainImg.src=this.src" src="https://www.robinsmorton.com/wp-content/uploads/Fort-Gordon-ICU-2-1024x583.jpg" alt="" class="img3">
+            <img onclick="mainImg.src=this.src" src="https://www.robinsmorton.com/wp-content/uploads/Fort-Gordon-ICU-2-1024x583.jpg" alt="" class="img4">
+            <img onclick="mainImg.src=this.src" src="https://www.robinsmorton.com/wp-content/uploads/Fort-Gordon-ICU-2-1024x583.jpg" alt="" class="img5">
+            <img onclick="mainImg.src=this.src" src="https://www.robinsmorton.com/wp-content/uploads/Fort-Gordon-ICU-2-1024x583.jpg" alt="" class="img6">
+
+
+        </div>
+        <div class="mainImg">
+            <img src="https://www.robinsmorton.com/wp-content/uploads/Fort-Gordon-ICU-2-1024x583.jpg" alt="" name="mainImg">
+        </div>
+    </div>
+
+
+<hr>
+</section>
+
+<section>
+     <div  id="location">
+
+      <div  class="box1">
+     <div onclick="setColor(this.id)" id="red"></div>
+     <div onclick="setColor(this.id)" id="blue"></div>
+     <div onclick="setColor(this.id)" id="green"></div>
+     <div onclick="setColor(this.id)" id="black"></div>
+     </div>
+</div>
+</section>
+
+    <script src="scr.js"></script>
+</body>
+</html>

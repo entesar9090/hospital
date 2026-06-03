@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;;
+    scroll-behavior: smooth;
+}
+main{
+    width: 100%;
+    height: 100vh;;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/070/715/636/non_2x/modern-hospital-room-with-window-view-overlooking-urban-landscape-photo.jpg") ;
+    background-repeat: no-repeat;;
+    
+    background-size: cover;
+    background-attachment: fixed;
+    
+
+}
+
+.contain{
+
+    
+    width: 140px;
+    height: 100vh;
+    background-color:rgba(6,14,30,0.2);
+
+    color: white;
+    
+}
+.contain
+p{
+    font-size: 30px;
+    padding: 10px;;
+    text-transform: capitalize;;
+}
+.contain:has(p:hover){
+    width: 200px;
+    color: white;
+    background-color: antiquewhite;
+    
+    
+}
+
+.contain:has(p:hover){
+    transition: width 0.5s;
+}
+
+
+.contain p a:hover{
+
+    color:brown;
+    cursor: pointer;;
+}
+
+#close,#open{
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 5px;;
+    font-size: large;
+    padding: 16px;;
+}
+#close{
+    position: absolute;
+    left: 125px;;
+}
+
+.hide {
+    display: none;
+}
+#open{
+    position: absolute;
+    left: 125px;;
+    top:66px;
+}
+
+p{
+    color: black;;
+}
+
+.menu{
+    display: block;
+    place-items: center;
+    align-content: center;
+
+    height: 80vh;;
+    font-size: 30px;;
+    font-weight: bold;
+    color:brown;
+    background-color: brown;
+}
+.contain p
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+.menu p{
+    font-size: 30px;;
+
+    
+}
+#home {
+    display: flex;
+    background-color:lightgray;
+
+    place-items: center;
+    align-items: center;
+    justify-content: center;;
+    height: 100vh;
+    
+    
+}
+
+#location{
+    display: flex;
+    place-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+#home p,#find-doctor p{
+    font-size: 26px;
+    margin-bottom: 20px;;
+    text-align: center;
+    color: dimgrey;
+    
+}
+
+#find-doctor{
+    display: flex;
+    max-width: 1200px;;
+    place-items: center;
+    background-color: white;
+    height: 100vh;;
+    gap:20px;
+}
+#find-doctor h1{
+    text-align: center;
+    margin-bottom: 20px;;
+}
+
+#search{
+    font-size: 43px;;
+    text-align: center;
+    border: 3px solid blue;
+
+}
+
+.imgFind{
+    width: 1000px;;
+    height: 800px;;
+}
+
+#news {
+
+    margin: auto;
+    max-width: 1600px;;
+    place-items: center;
+    align-items: center;
+    justify-content: center;
+    height:100vh;
+    
+   /* background-color: rgba(255, 135, 0, 0.7);*/
+    
+
+}
+.photo{
+    margin-top: 20px;;
+    max-width:fit-content;;
+    
+    
+    width: 100%;;
+    
+    
+
+    
+}
+.photo img{
+    
+    width: 200px;
+    height: 200px;;
+}
+#news .photo
+img{
+    border:5px solid burlywood;
+    
+    
+}
+
+.mainImg img{
+    
+    width: 100%;
+    height: 72vh;
+    
+    
+
+    
+
+
+
+    border: 5px solid brown;
+}
+
+.colorfull{
+    
+    background-color:darkolivegreen;
+    
+    
+    
+}
+.colorfull .mainImg{
+    
+    width: 100%;;
+    
+    
+}
+
+#btnScroll{
+    width: 70px;;
+    height: 20px;;
+    border: none;;
+    border-radius: 50%;
+    padding:30px 20px;
+    
+    font-size: large;
+    
+    margin:500px 1200px;
+    display: none;;
+    cursor: pointer;
+    position: fixed;
+
+
+
+}
+#location .box1{ 
+    display:inline-block;
+    margin-left: 1100px;;
+    
+
+    
+}
+
+
+ #red,#blue,#green,#black{
+
+   width: 200px;
+   height: 100px;
+   cursor: pointer;
+
+
+}
+
+#red{
+    background-color: red;
+}
+#blue{
+    background-color: blue;
+}
+#green{
+    background-color: green;
+}
+#black{
+    background-color: black;
+}
+
+
+
+
+
+
